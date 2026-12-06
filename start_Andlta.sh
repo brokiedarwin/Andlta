@@ -37,7 +37,7 @@ waydroid app launch com.roblox.client
 
 sleep 7.5
 
-waydroid app launch com.roblox.client
+waydroid app launch com.roblox.client # for somereason you need run 3 times to load android
 
 sleep 5
 
